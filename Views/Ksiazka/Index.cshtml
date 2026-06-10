@@ -1,0 +1,58 @@
+﻿@model IEnumerable<Biblioteka.Models.Ksiazka>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Tytul)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Autor)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IloscMag)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IloscDost)
+            </th>
+            <th>[Akcje]</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Tytul)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Autor)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IloscMag)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IloscDost)
+            </td>
+            <td>
+                <a asp-action="Wypozycz" asp-route-ksiazkaId="@item.Id">Wypozycz</a>
+                    <a asp-controller="Biblioteka" asp-action="Przypisz" asp-route-ksiazkaId="@item.Id">Przypisz</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

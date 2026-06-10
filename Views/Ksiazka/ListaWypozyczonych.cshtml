@@ -1,0 +1,65 @@
+﻿@using Biblioteka.Models.ViewModel
+@model IEnumerable<WypozyczeniaViewModel>
+
+@{
+    ViewData["Title"] = "ListaWypozyczonych";
+}
+
+<h1>ListaWypozyczonych</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Tytul)
+                @Html.DisplayNameFor(model => model.Autor)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Imie)
+                @Html.DisplayNameFor(model => model.Nazwisko)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DataWypozyczenia)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DataZwrotu)
+            </th>
+            <th>
+                [Akcje]
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Tytul)
+                @Html.DisplayFor(modelItem => item.Autor)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Imie)
+                @Html.DisplayFor(modelItem => item.Nazwisko)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DataWypozyczenia)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DataZwrotu)
+            </td>
+            <td>
+                    <a asp-action="Przedloz" asp-route-idWypozyczenia="@item.Id" class="nav-link">Przedłóż</a>
+                    <a asp-action="Zwroc" asp-route-idWypozyczenia="@item.Id" class="nav-link">Zwróć</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

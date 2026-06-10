@@ -1,0 +1,507 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\views\\ksiazka\\listawypozyczonych.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:views\\ksiazka\\listawypozyczonych.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\views\\ksiazka\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:views\\ksiazka\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\views\\czytelnik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:views\\czytelnik\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\views\\biblioteka\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:views\\biblioteka\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/biblioteka/True/SqlTable/dbo.BibliotekaKsiazki.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\controllers\\bibliotekacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:controllers\\bibliotekacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\controllers\\ksiazkacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:controllers\\ksiazkacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\controllers\\czytelnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:controllers\\czytelnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\migrations\\20250310104032_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:migrations\\20250310104032_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\services\\interfaces\\ibibliotekaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:services\\interfaces\\ibibliotekaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\services\\bibliotekaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:services\\bibliotekaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\services\\ksiazkaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:services\\ksiazkaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\services\\czytelnikservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:services\\czytelnikservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\bibliotekaksiazki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\bibliotekaksiazki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\bibliotekadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\bibliotekadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\bibliotekaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\bibliotekaa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\viewmodel\\wypozyczeniaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\viewmodel\\wypozyczeniaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\czytelnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\czytelnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\ksiazka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\ksiazka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\models\\wypozyczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:models\\wypozyczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\services\\interfaces\\iczytelnikservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:services\\interfaces\\iczytelnikservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\services\\interfaces\\iksiazkaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:services\\interfaces\\iksiazkaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\biblioteka.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:biblioteka.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|d:\\webowe desktopowe\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\biblioteka\\migrations\\20250407092342_skibidiinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E2D8E1B-6A86-48F7-905A-2DE4A116BD7F}|Biblioteka.csproj|solutionrelative:migrations\\20250407092342_skibidiinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250310104032_Init.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Migrations\\20250310104032_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250310104032_Init.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Migrations\\20250310104032_Init.cs",
+              "RelativeToolTip": "Migrations\\20250310104032_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T10:40:32.945Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Biblioteka\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Biblioteka\\Index.cshtml",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Biblioteka\\Index.cshtml",
+              "RelativeToolTip": "Views\\Biblioteka\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T09:48:45.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Ksiazka\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ksiazka\\Index.cshtml",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Ksiazka\\Index.cshtml",
+              "RelativeToolTip": "Views\\Ksiazka\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T10:48:01.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Czytelnik\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Czytelnik\\Index.cshtml",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Czytelnik\\Index.cshtml",
+              "RelativeToolTip": "Views\\Czytelnik\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-31T10:02:55.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T09:02:21.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T09:02:22.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListaWypozyczonych.cshtml",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Ksiazka\\ListaWypozyczonych.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ksiazka\\ListaWypozyczonych.cshtml",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Views\\Ksiazka\\ListaWypozyczonych.cshtml",
+              "RelativeToolTip": "Views\\Ksiazka\\ListaWypozyczonych.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-24T10:38:53.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dbo.BibliotekaKsiazki.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/biblioteka/True/SqlTable/dbo.BibliotekaKsiazki.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/biblioteka/True/SqlTable/dbo.BibliotekaKsiazki.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-07T09:51:42.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KsiazkaController.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\KsiazkaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KsiazkaController.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\KsiazkaController.cs",
+              "RelativeToolTip": "Controllers\\KsiazkaController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T09:35:17.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CzytelnikController.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\CzytelnikController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CzytelnikController.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\CzytelnikController.cs",
+              "RelativeToolTip": "Controllers\\CzytelnikController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T09:54:14.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T10:02:24.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BibliotekaController.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\BibliotekaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BibliotekaController.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\BibliotekaController.cs",
+              "RelativeToolTip": "Controllers\\BibliotekaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T08:51:13.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:02:58.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IBibliotekaService.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\Interfaces\\IBibliotekaService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IBibliotekaService.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\Interfaces\\IBibliotekaService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IBibliotekaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:38:47.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BibliotekaService.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\BibliotekaService.cs",
+              "RelativeDocumentMoniker": "Services\\BibliotekaService.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\BibliotekaService.cs",
+              "RelativeToolTip": "Services\\BibliotekaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T08:54:49.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KsiazkaService.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\KsiazkaService.cs",
+              "RelativeDocumentMoniker": "Services\\KsiazkaService.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\KsiazkaService.cs",
+              "RelativeToolTip": "Services\\KsiazkaService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T09:37:45.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CzytelnikService.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\CzytelnikService.cs",
+              "RelativeDocumentMoniker": "Services\\CzytelnikService.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\CzytelnikService.cs",
+              "RelativeToolTip": "Services\\CzytelnikService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T09:40:58.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250407092342_skibidiInit.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Migrations\\20250407092342_skibidiInit.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250407092342_skibidiInit.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Migrations\\20250407092342_skibidiInit.cs",
+              "RelativeToolTip": "Migrations\\20250407092342_skibidiInit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:18:24.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BibliotekaDbContext.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\BibliotekaDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\BibliotekaDbContext.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\BibliotekaDbContext.cs",
+              "RelativeToolTip": "Models\\BibliotekaDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T09:57:06.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Bibliotekaa.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Bibliotekaa.cs",
+              "RelativeDocumentMoniker": "Models\\Bibliotekaa.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Bibliotekaa.cs",
+              "RelativeToolTip": "Models\\Bibliotekaa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T08:36:47.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BibliotekaKsiazki.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\BibliotekaKsiazki.cs",
+              "RelativeDocumentMoniker": "Models\\BibliotekaKsiazki.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\BibliotekaKsiazki.cs",
+              "RelativeToolTip": "Models\\BibliotekaKsiazki.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T08:39:26.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WypozyczeniaViewModel.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\ViewModel\\WypozyczeniaViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModel\\WypozyczeniaViewModel.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\ViewModel\\WypozyczeniaViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModel\\WypozyczeniaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T09:55:56.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Czytelnik.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Czytelnik.cs",
+              "RelativeDocumentMoniker": "Models\\Czytelnik.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Czytelnik.cs",
+              "RelativeToolTip": "Models\\Czytelnik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T09:41:33.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:02:49.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Wypozyczenie.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Wypozyczenie.cs",
+              "RelativeDocumentMoniker": "Models\\Wypozyczenie.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Wypozyczenie.cs",
+              "RelativeToolTip": "Models\\Wypozyczenie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T09:42:47.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ICzytelnikService.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\Interfaces\\ICzytelnikService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICzytelnikService.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\Interfaces\\ICzytelnikService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICzytelnikService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:01:30.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IKsiazkaService.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\Interfaces\\IKsiazkaService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IKsiazkaService.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Services\\Interfaces\\IKsiazkaService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IKsiazkaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T10:37:03.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Ksiazka.cs",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Ksiazka.cs",
+              "RelativeDocumentMoniker": "Models\\Ksiazka.cs",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Models\\Ksiazka.cs",
+              "RelativeToolTip": "Models\\Ksiazka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T09:38:49.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-10T09:59:29.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Biblioteka.csproj",
+              "DocumentMoniker": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Biblioteka.csproj",
+              "RelativeDocumentMoniker": "Biblioteka.csproj",
+              "ToolTip": "D:\\WEBOWE DESKTOPOWE\\sieciowe \uD83D\uDD78\uFE0F\\przegladarkowe \uD83D\uDCC4\\Biblioteka\\Biblioteka.csproj",
+              "RelativeToolTip": "Biblioteka.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-10T09:46:24.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
